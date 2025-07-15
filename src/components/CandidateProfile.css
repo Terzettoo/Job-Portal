@@ -1,0 +1,62 @@
+.candidate-profile {
+  background-color: #f5f3ea;
+  min-height: calc(100vh - 56px);
+  padding: 2rem 0;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 4px solid #81b0db;
+}
+
+.card {
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+}
+
+.card-header {
+  padding: 1rem 1.5rem;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.badge {
+  font-weight: 500;
+  padding: 0.5em 0.75em;
+}
+
+.bg-primary {
+  background-color: #3182ce !important;
+}
+
+.bg-secondary {
+  background-color: #718096 !important;
+}
+
+.bg-info {
+  background-color: #4299e1 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .candidate-profile {
+    padding: 1rem 0;
+  }
+
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .card-body,
+  .card-header {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,135 @@
+.required-label::after {
+  content: " *";
+  color: red;
+}
+
+.add-job {
+  padding: 4rem 1rem;
+  background-color: #f5f3ea;
+  min-height: calc(100vh - 64px);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.add-job-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.add-job-header {
+  margin-bottom: 3rem;
+}
+
+.add-job-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1a202c;
+  margin-bottom: 1rem;
+}
+
+.add-job-header p {
+  color: #718096;
+  font-size: 1rem;
+}
+
+.add-job-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.form-group select,
+.form-group input[type="text"],
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  color: #4a5568;
+  transition: border-color 0.2s;
+}
+
+.form-group select:focus,
+.form-group input[type="text"]:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3182ce;
+}
+
+.job-type-options {
+  display: flex;
+  gap: 2rem;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+.radio-label span {
+  font-size: 0.875rem;
+  color: #4a5568;
+}
+
+.add-detail-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-detail-btn:hover {
+  background-color: #2c5282;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .add-job-header h1 {
+    font-size: 2rem;
+  }
+
+  .add-job-form {
+    padding: 1.5rem;
+  }
+
+  .job-type-options {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,186 @@
+.profile-management-container {
+  padding: 1.5rem 7rem;
+  background-color: #f5f3ea;
+  min-height: calc(100vh - 56px);
+}
+
+.profile-sidebar {
+  position: sticky;
+  top: 1rem;
+  height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+.profile-content-container {
+  height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding-right: 1rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.profile-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.profile-card-mobile {
+  background: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #81b0db;
+}
+
+.profile-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.profile-sections-mobile {
+  margin-bottom: 1rem;
+}
+
+.section-btn {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-radius: 0.25rem;
+  color: #4a5568;
+  transition: all 0.2s;
+}
+
+.section-btn:hover {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.section-btn.active {
+  background-color: #81b0db;
+  color: white;
+}
+
+.section-title {
+  color: #2d3748;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #81b0db;
+  margin-bottom: 1.5rem;
+}
+
+.profile-section {
+  margin-bottom: 2rem;
+}
+
+/* Form item styles */
+.education-item,
+.experience-item,
+.certification-item,
+.achievement-item,
+.skill-item,
+.language-item {
+  background-color: #f8f9fa;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .profile-management-container {
+    padding: 1rem;
+  }
+
+  .profile-sidebar {
+    position: static;
+    height: auto;
+    margin-bottom: 1rem;
+  }
+
+  .profile-content-container {
+    height: auto;
+    overflow-y: visible;
+    padding-right: 0;
+    padding: 1rem;
+  }
+
+  .profile-card {
+    padding: 1rem;
+  }
+
+  .mobile-profile-nav {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Badge styles */
+.badge {
+  padding: 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* Form control styles */
+.form-control,
+.form-select {
+  margin-bottom: 0.5rem;
+}
+
+.form-label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+/* Button styles */
+.btn-outline-primary {
+  border-color: #81b0db;
+  color: #81b0db;
+}
+
+.btn-outline-primary:hover {
+  background-color: #81b0db;
+  color: white;
+}
+
+.btn-primary {
+  background-color: #81b0db;
+  border-color: #81b0db;
+}
+
+.btn-primary:hover {
+  background-color: #6a9ac5;
+  border-color: #6a9ac5;
+}
+
+.btn-outline-danger {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Text styles */
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* List styles */
+.list-unstyled {
+  padding-left: 0;
+  list-style: none;
+}

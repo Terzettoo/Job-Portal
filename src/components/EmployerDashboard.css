@@ -1,0 +1,165 @@
+/* Employer Dashboard Styles */
+.employer-dashboard {
+  background-color: #f5f3ea;
+  min-height: calc(100vh - 56px - 60px); /* Account for navbar and footer */
+  padding-top: 1rem;
+  padding: 0 4rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Stat Cards */
+.stat-card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.stat-card-active {
+  background-color: #6495ed;
+}
+
+.stat-card-applicants {
+  background-color: #8da399;
+}
+
+.stat-card-shortlisted {
+  background-color: #71bc78;
+}
+
+.stat-card-expiring {
+  background-color: #ffc72c;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Tables */
+.table {
+  margin-bottom: 0;
+}
+
+.table th {
+  border-top: none;
+  font-weight: 600;
+  color: #495057;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Analytics Cards */
+.analytics-card {
+  background: white;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  height: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.analytics-card h6 {
+  color: #495057;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.analytics-value {
+  font-size: 1.75rem;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+}
+
+/* Graph Visualizations */
+.graph-container {
+  margin-top: 1rem;
+}
+
+.graph-bars {
+  display: flex;
+  align-items: flex-end;
+  height: 150px;
+  gap: 15px;
+  padding-bottom: 30px;
+  position: relative;
+}
+
+.graph-bar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.graph-bar {
+  width: 100%;
+  background-color: #81b0db;
+  border-radius: 4px 4px 0 0;
+  min-width: 10px;
+  transition: height 0.3s ease;
+}
+
+.graph-day-label {
+  position: absolute;
+  bottom: 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-top: 5px;
+}
+
+.job-views-filter {
+  width: 250px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .stat-card {
+    padding: 1rem;
+  }
+
+  .stat-icon {
+    font-size: 1.5rem;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .job-views-filter {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

@@ -1,0 +1,100 @@
+.saved-jobs-container {
+  background-color: #f5f3ea;
+  min-height: calc(100vh - 56px);
+  padding-top: 2rem;
+}
+
+.filter-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 1rem;
+}
+
+.job-card {
+  transition: transform 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+}
+
+.job-card .card {
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.job-title {
+  color: #2d3748;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.job-title:hover {
+  color: #3182ce;
+}
+
+.job-meta {
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+.skills-tags .badge {
+  font-weight: normal;
+  padding: 0.35em 0.65em;
+}
+
+.no-jobs-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sort-dropdown {
+  display: flex;
+  align-items: center;
+}
+
+.sort-dropdown label {
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+.sort-dropdown select {
+  width: auto;
+  display: inline-block;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+  .job-card .card-body .row > div {
+    margin-bottom: 1rem;
+  }
+  
+  .job-card .d-flex.justify-content-end {
+    justify-content: start !important;
+  }
+  
+  .filter-card {
+    position: static;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .d-flex.justify-content-between.align-items-center.mb-4 {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  
+  .sort-dropdown {
+    margin-top: 1rem;
+    width: 100%;
+  }
+  
+  .sort-dropdown select {
+    width: 100%;
+  }
+}
